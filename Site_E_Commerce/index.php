@@ -42,7 +42,7 @@ session_start();
                 <div class="tag-box">
                     <div class="tag">BIENVENUE &wedbar;</div>
                 </div>
-                <h1>VENTE D'ARMES <br> PAS CHER</h1>
+                <h1>VENT D'ARMES <br> PAS CHER</h1>
 
                 <p class="desc">
                     Boutique spécialisée en armement et accessoires — 
@@ -62,4 +62,5 @@ session_start();
     <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.74/build/spline-viewer.js"></script>
 </body>
 </html>
+
 
