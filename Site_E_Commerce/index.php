@@ -26,8 +26,6 @@ session_start();
                 <a href="#">MUNITIONS</a>
                 <a href="#">ARMES BLANCHES</a>
             </nav>
-
-            <!-- 🔽 Bouton dynamique -->
             <?php if (isset($_SESSION['user_id'])): ?>
                 <button class="btn-logout">
                     <a href="logout.php" id="deco">Déconnexion</a>
@@ -64,3 +62,4 @@ session_start();
     <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.74/build/spline-viewer.js"></script>
 </body>
 </html>
+
